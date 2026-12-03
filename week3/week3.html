@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aringay National High School</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script>if(sessionStorage.getItem('anhsSplash'))document.documentElement.classList.add('no-splash');</script>
+</head>
+
+<body>
+
+    <!-- SPLASH SCREEN -->
+    <div class="splash" id="splash" aria-hidden="true">
+        <div class="splash-inner">
+            <img src="images/anhslogo.png" alt="">
+            <div class="splash-title">ARINGAY NATIONAL HIGH SCHOOL</div>
+            <p>Empowering learners, building brighter futures.</p>
+            <div class="splash-bar"><span></span></div>
+        </div>
+    </div>
+
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="brand">
+                <img src="images/anhslogo.png" alt="ANHS Logo">
+                <div>
+                    <h2>ARINGAY NHS</h2>
+                    <span>Aringay National High School</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#history">About</a></li>
+                <li><a href="#announcements">Announcements</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="login.html" id="login-link">Login</a></li>
+                <li><a href="#enrollment" class="nav-button">Enrollment</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO CAROUSEL -->
+    <main>
+
+    <section class="carousel" id="home">
+
+        <div class="carousel-slide active">
+            <img src="images/campus1.jpg"
+                 alt="Aringay National High School campus">
+
+            <div class="slide-caption">
+                <span class="eyebrow">WELCOME TO</span>
+                <h1>Aringay National High School</h1>
+                <p>Empowering learners, building brighter futures.</p>
+                <a href="#history" class="primary-btn">
+                    Discover Our School
+                </a>
+            </div>
+        </div>
+
+        <div class="carousel-slide">
+            <img src="images/campus2.jpg"
+                 alt="School community and activities">
+
+            <div class="slide-caption">
+                <span class="eyebrow">OUR COMMITMENT</span>
+                <h1>Excellence in Education</h1>
+                <p>Developing knowledge, skills, and character.</p>
+                <a href="#history" class="primary-btn">
+                    Learn More
+                </a>
+            </div>
+        </div>
+
+        <div class="carousel-slide">
+            <img src="images/campus3.jpg"
+                 alt="School campus activities">
+
+            <div class="slide-caption">
+                <span class="eyebrow">OUR COMMUNITY</span>
+                <h1>Proud to Be ANHS</h1>
+                <p>Growing together through learning and service.</p>
+                <a href="#gallery" class="primary-btn">
+                    View Gallery
+                </a>
+            </div>
+        </div>
+
+        <button class="carousel-btn prev"
+                id="prev-btn" aria-label="Previous slide">
+            &#10094;
+        </button>
+
+        <button class="carousel-btn next"
+                id="next-btn" aria-label="Next slide">
+            &#10095;
+        </button>
+
+        <div class="carousel-dots">
+            <button class="dot active" aria-label="Slide 1"></button>
+            <button class="dot" aria-label="Slide 2"></button>
+            <button class="dot" aria-label="Slide 3"></button>
+        </div>
+
+    </section>
+
+
+    <!-- SCHOOL INTRODUCTION -->
+    <section class="welcome section">
+        <div class="section-heading">
+            <span class="eyebrow dark">WELCOME TO ANHS</span>
+            <h2>Education for a Better Tomorrow</h2>
+            <p>
+                A learning community dedicated to helping students
+                develop their potential and prepare for the future.
+            </p>
+        </div>
+
+        <a href="#history" class="text-link">
+            Discover our story →
+        </a>
+    </section>
+
+
+    <!-- SCHOOL HISTORY -->
+    <section class="history section" id="history">
+
+        <div class="history-image">
+            <img src="images/sample1.jpg"
+                 alt="Aringay National High School">
+        </div>
+
+        <div class="history-content">
+            <span class="eyebrow dark">GET TO KNOW US</span>
+            <h2>Our School History</h2>
+
+            <p>
+                Aringay National High School is a learning institution
+                serving the educational needs of the community in
+                Aringay, La Union.
+            </p>
+
+            <p>
+                Our school continues to provide opportunities for
+                students to learn, grow, develop their abilities,
+                and prepare themselves for their chosen paths.
+            </p>
+
+            <p>
+                Through the dedication of educators, students,
+                parents, and the community, ANHS remains committed
+                to creating a meaningful learning environment.
+            </p>
+
+            <a href="#enrollment" class="text-link">
+                Learn more about our school →
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- ANNOUNCEMENTS -->
+    <section class="announcements section" id="announcements">
+
+        <div class="section-heading">
+            <span class="eyebrow dark">LATEST UPDATES</span>
+            <h2>School Announcements</h2>
+            <p>Stay informed about the latest news and notices.</p>
+        </div>
+
+        <div class="card-grid">
+
+            <article class="info-card">
+                <div class="card-image">
+                    <img src="images/event2.jpg"
+                         alt="School announcement">
+                </div>
+                <div class="card-content">
+                    <span class="category">ANNOUNCEMENT</span>
+                    <h3>Important School Updates</h3>
+                    <p>
+                        Check this section regularly for important
+                        school announcements and reminders.
+                    </p>
+                    <span class="card-date">School Administration</span>
+                </div>
+            </article>
+
+            <article class="info-card">
+                <div class="card-image">
+                    <img src="images/event1.jpg"
+                         alt="Student activities">
+                </div>
+                <div class="card-content">
+                    <span class="category">STUDENT NOTICE</span>
+                    <h3>Student Information</h3>
+                    <p>
+                        Find updates and reminders relevant to
+                        students and their academic activities.
+                    </p>
+                    <span class="card-date">School Administration</span>
+                </div>
+            </article>
+
+            <article class="info-card">
+                <div class="card-image">
+                    <img src="images/event3.jpg"
+                         alt="School community">
+                </div>
+                <div class="card-content">
+                    <span class="category">GENERAL NOTICE</span>
+                    <h3>Community Updates</h3>
+                    <p>
+                        Stay connected with the activities and
+                        developments within our school community.
+                    </p>
+                    <span class="card-date">School Administration</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+    <section class="gallery section" id="gallery">
+
+        <div class="section-heading">
+            <span class="eyebrow dark">OUR MEMORIES</span>
+            <h2>School Photo Gallery</h2>
+            <p>
+                A glimpse of the people, activities, and moments
+                that make our school community special.
+            </p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <img src="images/logo.jpg"
+                 alt="School campus and facilities">
+
+            <img src="images/event4.jpg"
+                 alt="School activities">
+
+            <img src="images/event5.jpg"
+                 alt="Student activities">
+
+            <img src="images/community.jpg"
+                 alt="School community">
+
+        </div>
+
+    </section>
+
+
+    <!-- EVENTS -->
+    <section class="events section" id="events">
+
+        <div class="section-heading">
+            <span class="eyebrow dark">WHAT'S HAPPENING</span>
+            <h2>Events and Activities</h2>
+            <p>
+                Discover school activities, celebrations,
+                and upcoming events.
+            </p>
+        </div>
+
+        <div class="event-placeholder">
+            <div class="event-icon">📅</div>
+            <h3>Stay Tuned for Upcoming Events</h3>
+            <p>
+                School activities and event schedules will be
+                posted here. Visit this page for updates.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- ENROLLMENT -->
+    <section class="enrollment section" id="enrollment">
+
+        <div class="enrollment-content">
+            <span class="eyebrow">BE PART OF OUR COMMUNITY</span>
+
+            <h2>Start Your Journey With ANHS</h2>
+
+            <p>
+                Take the next step in your educational journey.
+                Visit the school for official enrollment
+                requirements, schedules, and procedures.
+            </p>
+
+            <a href="https://www.facebook.com/anhslaunion"
+               class="primary-btn">
+                 Facebook Page
+            </a>
+            <a href="mailto:aringaynationalhighschool@gmail.com"
+               class="primary-btn">
+                Email 
+            </a>
+            
+        </div>
+
+    </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <h2>ARINGAY NATIONAL HIGH SCHOOL</h2>
+                <p>
+                    Empowering learners, building brighter futures.
+                </p>
+                <p>Aringay, La Union, Philippines</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#history">About Us</a>
+                <a href="#announcements">Announcements</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#enrollment">Enrollment</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Aringay National High School.
+                All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
